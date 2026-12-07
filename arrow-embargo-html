@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Access Unavailable | Arrow Electronics</title>
+<style>
+  /* DEMO: fonts loaded from live Arrow CDN. Final delivery should embed them (base64) or fall back to system fonts,
+     since static4.arrow.com may also be blocked in embargoed regions. */
+  @font-face{font-family:'ArrowDisplayBold';src:url(https://static4.arrow.com/-/media/arrow/webfont/v200/WOFF2/ArrowDisplay_W_Bd.woff2) format('woff2'),url(https://static4.arrow.com/-/media/arrow/webfont/v200/WOFF/ArrowDisplay_W_Bd.woff) format('woff');font-display:swap}
+  @font-face{font-family:'ArrowDisplayLight';src:url(https://static4.arrow.com/-/media/arrow/webfont/v200/WOFF2/ArrowDisplay_W_Lt.woff2) format('woff2'),url(https://static4.arrow.com/-/media/arrow/webfont/v200/WOFF/ArrowDisplay_W_Lt.woff) format('woff');font-display:swap}
+  @font-face{font-family:'ArrowTextRegular';src:url(https://static4.arrow.com/-/media/arrow/webfont/v200/WOFF2/ArrowText_W_Rg.woff2) format('woff2'),url(https://static4.arrow.com/-/media/arrow/webfont/v200/WOFF/ArrowText_W_Rg.woff) format('woff');font-display:swap}
+
+  :root{
+    --dark:#171c24; --dark-2:#1f2632; --blue:#0069aa; --blue-light:#72cdf4;
+    --text:#222; --muted:#69789c; --bg:#fff; --white:#fff;
+    --sys:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{height:100%}
+  body{display:flex;flex-direction:column;min-height:100vh;background:var(--bg);color:var(--text);
+       font-family:'ArrowTextRegular',var(--sys);-webkit-font-smoothing:antialiased}
+
+  .banner{background:var(--dark);border-bottom:4px solid var(--blue)}
+  .banner__inner{max-width:1200px;margin:0 auto;padding:24px 16px;display:flex;justify-content:center;align-items:center}
+  .logo{display:block;width:140px;height:auto}
+  main{flex:1;display:flex;align-items:center;justify-content:center;padding:64px 16px;text-align:center}
+  .card{max-width:720px}
+  .icon{width:64px;height:64px;margin:0 auto 28px;color:#000}
+  h1{font-family:'ArrowDisplayBold',var(--sys);font-weight:700;font-size:clamp(28px,5vw,44px);line-height:1.15;color:var(--dark);margin-bottom:20px}
+  .lead{font-family:'ArrowDisplayLight',var(--sys);font-size:clamp(18px,2.4vw,22px);line-height:1.5;color:var(--dark-2);margin-bottom:16px}
+  .body{font-size:16px;line-height:1.7;color:var(--muted)}
+  .divider{width:64px;height:4px;background:#000;margin:32px auto 0;border-radius:2px}
+
+  footer{background:var(--dark);color:#b3b3b3;border-top:4px solid var(--blue)}
+  .footer__inner{max-width:1200px;margin:0 auto;padding:28px 16px;display:flex;flex-direction:column;align-items:center;gap:12px;text-align:center;font-size:13px}
+  footer .logo{width:100px;opacity:.9}
+</style>
+</head>
+<body>
+
+<header class="banner">
+  <div class="banner__inner">
+    <svg class="logo" viewBox="0 0 107 24" role="img" aria-label="Arrow Electronics" xmlns="http://www.w3.org/2000/svg"><use href="#arrow-logo"/></svg>
+  </div>
+</header>
+
+<main>
+  <div class="card">
+    <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+      <path fill="currentColor" fill-rule="nonzero" d="M12.5734226,2 L12.5739626,2.01619609 C17.8297342,2.31360617 22,6.6697942 22,12 C22,17.5228475 17.5228475,22 12,22 C6.4771525,22 2,17.5228475 2,12 C2,6.62025762 6.24813924,2.23272133 11.5728506,2.00895824 L11.5734226,2 L12.5734226,2 Z M20.0639371,16.001093 L16.9981143,16.0009852 C16.2919398,17.9124467 15.1099293,19.6270207 13.612944,20.855539 C16.4476685,20.3430203 18.820521,18.502295 20.0639371,16.001093 Z M6.76515239,16.0009852 L3.93606293,16.001093 C5.13368567,18.4101791 7.37908554,20.2065416 10.0759535,20.7938713 C8.61407238,19.5698181 7.4595583,17.8805915 6.76515239,16.0009852 Z M11.573,16 L7.83792855,16.00105 C8.62534154,17.9311105 9.94331694,19.6108107 11.5734293,20.657491 L11.573,16 Z M15.9253381,16.00105 L12.573,16 L12.574009,20.3950192 C14.0269183,19.3411386 15.2007602,17.777093 15.9253381,16.00105 Z M6.44487435,9.00032848 L3.51197015,9.00041586 C3.18040935,9.93863511 3,10.9482491 3,12 C3,13.0521223 3.18053678,14.0620779 3.51232144,15.000578 L6.44427235,15.0003393 C6.17787593,14.0246221 6.0349137,13.0128076 6.0349137,12 C6.0349137,10.986801 6.17806163,9.97530896 6.44487435,9.00032848 Z M11.573,9 L7.48527165,9.00025747 C7.19329537,9.97054195 7.0349137,10.9848498 7.0349137,12 C7.0349137,13.0148453 7.19310634,14.0296679 7.48462259,15.0008996 L11.573,15 L11.573,9 Z M16.277995,9.00025747 L12.573,9 L12.573,15 L16.2786441,15.0008996 C16.5401102,14.1297846 16.6943226,13.2236024 16.7233374,12.313789 L16.728353,12 C16.728353,10.9848498 16.5699713,9.97054195 16.277995,9.00025747 Z M20.4880298,9.00041586 L17.3183923,9.00032848 C17.5852051,9.97530896 17.728353,10.986801 17.728353,12 C17.728353,13.0128076 17.5853908,14.0246221 17.3189943,15.0003393 L20.4876786,15.000578 C20.8194632,14.0620779 21,13.0521223 21,12 C21,10.9482491 20.8195907,9.93863511 20.4880298,9.00041586 Z M10.1000855,3.2013477 L9.93638257,3.23769642 C7.30133026,3.85588842 5.11234788,5.63200232 3.93556522,7.9999083 L6.76637983,8.00029658 C7.4645606,6.11572865 8.62722898,4.42419872 10.1000855,3.2013477 Z M7.83975597,7.99979179 L11.573,8 L11.5733403,3.35901382 C9.94359789,4.40425029 8.62699665,6.07673381 7.83975597,7.99979179 Z M12.5737129,3.62083107 L12.573,8 L15.9235107,7.99979179 C15.199045,6.23007944 14.0262758,4.67257298 12.5737129,3.62083107 Z M13.5866157,3.1394057 L13.6490606,3.1896462 C15.1286068,4.4133966 16.2964764,6.10971011 16.9968869,8.00029658 L20.0644348,7.9999083 C18.8173376,5.49051644 16.4334661,3.6457504 13.5866157,3.1394057 Z"/>
+    </svg>
+    <h1>This site is not available in your region</h1>
+    <p class="lead">Arrow Electronics is unable to provide access to this website from your current location.</p>
+    <p class="body">We apologize for any inconvenience.</p>
+    <div class="divider" aria-hidden="true"></div>
+  </div>
+</main>
+
+<footer>
+  <div class="footer__inner">
+    <svg class="logo" viewBox="0 0 107 24" role="img" aria-label="Arrow Electronics" xmlns="http://www.w3.org/2000/svg"><use href="#arrow-logo"/></svg>
+    <p>&copy; 2026 Arrow Electronics, Inc. All rights reserved.</p>
+  </div>
+</footer>
+
+<!-- Arrow logo, inlined once (source: wp-content/themes/company/resources/assets/images/logo-arrow.svg) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="arrow-logo" viewBox="0 0 107 24">
+    <path fill="#FEFEFE" fill-rule="evenodd" d="M96.5997 22.4669L100.684 22.4669C101.582 22.4669 102.352 21.8315 102.523 20.9516L106.162 2.23028C106.361 1.21722 105.698 0.233494 104.682 0.0343044C103.668 -0.161219 102.684 0.498672 102.486 1.51417L99.1415 18.7214L98.1407 18.7214L94.862 1.85267C94.6909 0.972816 93.9199 0.337366 93.0241 0.337366L89.4509 0.337366C88.554 0.337366 87.7829 0.972816 87.6118 1.85267L84.3319 18.7214L83.3347 18.7214L80.0536 1.85267C79.8837 0.972816 79.1114 0.337366 78.2157 0.337366L60.34 0.337366C59.3073 0.337366 58.469 1.17567 58.469 2.20828L58.469 14.9772C58.469 16.0122 59.3073 16.8493 60.34 16.8493C61.3762 16.8493 62.2133 16.0122 62.2133 14.9772L62.2133 4.08286L76.6723 4.08286L79.9522 20.9516C80.1232 21.8315 80.8931 22.4669 81.7876 22.4669L85.8741 22.4669C86.771 22.4669 87.5421 21.8315 87.7132 20.9516L90.9931 4.08286L91.4807 4.08286L94.7618 20.9516C94.9305 21.8315 95.704 22.4669 96.5997 22.4669ZM1.43441 22.7586C1.58105 22.7941 1.73136 22.8112 1.87433 22.8112C2.71997 22.8112 3.48618 22.2356 3.69515 21.3765L7.85613 4.08249L10.013 4.08249L14.0933 21.0295C14.295 21.8714 15.0489 22.4666 15.9141 22.4666L22.2112 22.4666C23.2475 22.4666 24.0846 21.627 24.0846 20.5932L24.0846 4.08249L29.7022 4.08249L29.7022 11.2313C29.7022 11.5442 29.7816 11.8533 29.9307 12.1271L35.0351 21.4902C35.365 22.0914 35.9968 22.4666 36.6799 22.4666L41.4482 22.4666C42.4821 22.4666 43.3216 21.627 43.3216 20.5932L43.3216 4.08249L48.938 4.08249L48.938 11.2313C48.938 11.5442 49.015 11.8533 49.1653 12.1271L54.2721 21.4902C54.6009 22.0914 55.2314 22.4666 55.9158 22.4666L71.747 22.4666C72.7821 22.4666 73.6192 21.627 73.6192 20.5932L73.6192 7.82554C73.6192 6.79416 72.7821 5.95218 71.747 5.95218C70.7144 5.95218 69.8749 6.79416 69.8749 7.82554L69.8749 18.7211L57.029 18.7211L52.6823 10.7523L52.6823 2.20913C52.6823 1.17531 51.8428 0.336999 50.8089 0.336999L41.4482 0.336999C40.4132 0.336999 39.5737 1.17531 39.5737 2.20913L39.5737 18.7211L37.7932 18.7211L33.4489 10.7523L33.4489 2.20913C33.4489 1.17531 32.6082 0.336999 31.5743 0.336999L22.2112 0.336999C21.1786 0.336999 20.3391 1.17531 20.3391 2.20913L20.3391 18.7211L17.3891 18.7211L13.3076 1.77043C13.1059 0.930901 12.3544 0.336999 11.4892 0.336999L6.38115 0.336999C5.51596 0.336999 4.76319 0.930901 4.56034 1.77043L0.0523023 20.5003C-0.189658 21.5073 0.431129 22.5167 1.43441 22.7586Z"/>
+  </symbol>
+</svg>
+</body>
+</html>
